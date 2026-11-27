@@ -28,7 +28,6 @@ Questions to answer
 1. What receptors does caffeine target?
 2. What other drugs act on those proteins and what do they treat?
 
-## Data handling 
-- Information to be completed in the following weeks 
-
+# Access 
+Can access to the html file by clicking on the link of the "About" section of this repository. 
 
