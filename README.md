@@ -4,7 +4,7 @@ This repository looks into the programming of a website which integrates SPARQL 
 
 **Which diseases are treated with medicine that act on the same receptors as coffee? Do these medicines work in the same (agonist) or opposite way (antagonist)?**
 
-**Relevance:** Caffeine is the most widely consumed, not only present in coffee but also in tea, energy drinks or even as a supplement in exercise. Consumed by 80-90% of the US population daily (https://doi.org/10.1097/MOL.0b013e3280127b04), caffeine becomes a recurring metabolite in our systems. Therefore it is important to remember its activity as a drug, targetting specific receptors. These receptors might also be targetted by other drugs intended for medical use. Meaning that there is a possibility for the caffeine and medical drugs to interact with one another. This can sometimes lead to the same or magnifying effects, whereas it might also produce the opposite than intended results.
+**Relevance:** Caffeine is the most widely consumed, not only present in coffee but also in tea, energy drinks or even as a supplement in exercise. Consumed by 80-90% of the US population daily (Castaldo, 2021), caffeine becomes a recurring metabolite in our systems. Therefore it is important to remember its activity as a drug, targetting specific receptors. These receptors might also be targetted by other drugs intended for medical use. Meaning that there is a possibility for the caffeine and medical drugs to interact with one another. This can sometimes lead to the same or magnifying effects, whereas it might also produce the opposite than intended results.
 
 ## Files 
 - `LICENSE.md` - license of repository
