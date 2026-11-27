@@ -1,15 +1,14 @@
-// ===== tabs.js: switches between the tabs =====
+// switch between the tabs on the right
 
-// ---------- Tabs ----------
 const tabs = document.querySelectorAll('.tab');
 const panels = document.querySelectorAll('.panel');
 
 function showTab(id) {
-  tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === id));
-  panels.forEach(p => p.classList.toggle('active', p.id === id));
+  tabs.forEach(tab => tab.classList.toggle('active', tab.dataset.tab === id));
+  panels.forEach(panel => panel.classList.toggle('active', panel.id === id));
   window.scrollTo(0, 0);
 }
 
-document.querySelectorAll('[data-tab]').forEach(button => {
-  button.addEventListener('click', () => showTab(button.dataset.tab));
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => showTab(tab.dataset.tab));
 });
