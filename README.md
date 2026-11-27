@@ -22,7 +22,9 @@ This repository looks into the programming of a website which integrates SPARQL 
 - To be added and described in the following weeks
 
 # Methodology 
-*Need to add details on set up and required softwares.*
+A combination of SPARQL, JavaScript, css and d3 language and tools were used for the process of the project. 
+
+Questions to answer
 1. What receptors does caffeine target?
 2. What other drugs act on those proteins and what do they treat?
 
