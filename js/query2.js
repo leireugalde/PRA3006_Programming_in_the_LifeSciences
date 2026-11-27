@@ -8,9 +8,9 @@ async function showQuery2() {
   const rows = await runQuery(query);
   document.getElementById('query2-count').textContent = rows.length;
 
+  // table
   const table = document.getElementById('query2-results');
   table.innerHTML = '';
-
   for (const row of rows) {
     const tr = document.createElement('tr');
     tr.appendChild(linkCell(row.drug.value, row.drugLabel.value));
@@ -18,28 +18,13 @@ async function showQuery2() {
     table.appendChild(tr);
   }
 
-  drawChart(rows);   // after the table, so the table still shows if the chart fails
-}
-
-// bar chart: how many conditions each drug treats
-function drawChart(rows) {
+  // chart: how many conditions each drug treats
   const counts = {};
   for (const row of rows) {
     const drug = row.drugLabel.value;
     counts[drug] = (counts[drug] || 0) + 1;
   }
-
-  new Chart(document.getElementById('query2-chart'), {
-    type: 'bar',
-    data: {
-      labels: Object.keys(counts),
-      datasets: [{ data: Object.values(counts), backgroundColor: '#e8743b' }]
-    },
-    options: {
-      indexAxis: 'y',
-      plugins: { legend: { display: false } }
-    }
-  });
+  barChart('#query2-chart', counts, 'conditions');
 }
 
 showQuery2().catch(error => {

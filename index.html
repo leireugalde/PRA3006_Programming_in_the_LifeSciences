@@ -13,7 +13,7 @@
   <div class="layout">
 
     <main>
-      <!-- HOME TAB -->
+
       <!-- HOME TAB -->
       <section id="home" class="panel active">
 
@@ -32,11 +32,6 @@
             also produce the opposite than intended results.</p>
 
           <b>What is caffeine, more on the science?</b>
-          <figure class="molecule">
-              <img src="caffeine_structure.png" alt="Chemical structure of caffeine (C8H10N4O2)">
-               <figcaption>The caffeine molecule. Image: Wikimedia Commons</figcaption>
-              </figure>
-
           <p>Caffeine, derived from plants, it is one of the most common biological stimulants. It belongs to the methylxanthine chemical family, which antagonizes
             adenosine receptors in the central nervous system. Other active methylxanthines include theophylline, such as in tea. Caffeine is quickly absorbed into the bloodstream, and
             travels to the adenosine receptors in the brain. </p>
@@ -95,6 +90,7 @@
 
         <div class="box">
           <h3>Results</h3>
+          <div id="query1-chart"></div>
                    <p>Wikidata currently lists <span id="query1-count">…</span> protein items that caffeine interacts with. This table loads live from Wikidata every time the page is opened.</p>
           <table>
             <thead>
@@ -133,7 +129,7 @@
       </section>
 
       <!-- SECTIONS 2 TAB-->
-      <section id="section23" class="panel">
+      <section id="section2" class="panel">
 
         <div class="box">
           <h2>Section 2: Other conditions treated by drugs that act on caffeine's receptors </h2>
@@ -147,10 +143,11 @@
 
         <div class="box">
           <h3>Results</h3>
+          <div id="query2-chart"></div>
           <p>Wikidata currently lists <span id="query2-count">…</span> drug condition pairs. These load live from Wikidata every time the page is opened.</p>
 
           <!-- Bar chart -->
-          <canvas id="query2-chart" height="220"></canvas>
+          <div id="query2-chart"></div>
 
 
           <!-- Full table, folded away -->
@@ -183,13 +180,13 @@
 
           <h4>Drugs working the opposite way to caffeine</h4>
       <ul>
-          <li><strong>Adenosine</strong> is an agonist: it activates the adenosine receptors that caffeine blocks. It treats fast heart rhythms (Wolff–Parkinson–White syndrome, paroxysmal tachycardia).</li>
-      <li><strong>Dantrolene</strong> is an antagonist of ryanodine receptors: it blocks the calcium release that caffeine activates. It treats malignant hyperthermia and muscle spasticity.</li>
-      <li><strong>Procaine</strong> also blocks ryanodine receptors, the opposite of caffeine. It is a local anaesthetic used against pain.</li>
+          <li>>Adenosine is an agonist: it activates the adenosine receptors that caffeine blocks. It treats fast heart rhythms (Wolff–Parkinson–White syndrome, paroxysmal tachycardia).</li>
+      <li>Dantrolene is an antagonist of ryanodine receptors: it blocks the calcium release that caffeine activates. It treats malignant hyperthermia and muscle spasticity.</li>
+      <li>Procaine also blocks ryanodine receptors, the opposite of caffeine. It is a local anaesthetic used against pain.</li>
       </ul>
           </li>
 
-  <p>In total, <strong>4 drugs (17 conditions)</strong> work the same way as caffeine, and <strong>3 drugs (10 conditions)</strong> work the opposite way. The agonist or antagonist behaviour of each drug
+  <p>In total, 4 drugs (17 conditions) work the same way as caffeine, and 3 drugs (10 conditions) work the opposite way. The agonist or antagonist behaviour of each drug
      was looked up in pharmacology databases (Guide to Pharmacology, DrugBank)</p>
      </div>
 
@@ -226,8 +223,8 @@
         <span class="tab-title">Section 1</span>
         <span class="tab-text"> Which receptors does caffeine target?</span>
       </button>
-      <button class="tab" data-tab="section23">
-        <span class="tab-title">Sections 2</span>
+      <button class="tab" data-tab="section2">
+        <span class="tab-title">Section 2</span>
         <span class="tab-text"> Other drugs targetting the same receptors?</span>
       </button>
 
@@ -236,7 +233,7 @@
   </div>
 
   <!-- SCRIPT CONNECTING -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="js/tabs.js"></script>
   <script src="js/wikidata.js"></script>
   <script src="js/query1.js"></script>
