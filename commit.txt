@@ -1,0 +1,5 @@
+This tab is used to keep the commit and push code required for the terminal. 
+In case it is forgotten and can therefore be directly pasted in. 
+
+git commit -m "Update page content"
+git push
