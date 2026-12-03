@@ -1,40 +1,45 @@
-/* colours: background #fbe9ec, text #3b2a20, brown #6b3f2a, orange #c8693a, borders #ecd9d6 */
+/* adds style for entire html  */
+/* follows css language. rule = selector { property : value } -> what and how changes  */
 
-body { margin: 0; padding: 30px 16px; background: #d5677a; color: #3b2a20;
+/* color information */
+body { margin: 0; padding: 30px 16px; background: #d5677a; color: #3b2a20;  
        font: 17px/1.7 "Nunito", Arial, sans-serif; }
 h1, h2, h3, .tab-title { font-family: "Playfair Display", Georgia, serif; color: #6b3f2a; }
-h1 { text-align: center; }
-h2, a, summary { color: #c8693a; }
-b { display: block; margin-top: 16px; color: #6b3f2a; }
+h1 { text-align: center; } /* title centered  */
+h2, a, summary { color: #c8693a; } /* headers, links, summary*/
+b { display: block; margin-top: 16px; color: #6b3f2a; } 
+
 
 /* layout: text on the left, tabs on the right */
+/* grid turns layout into grid, 2 columns + pxls. connect to <main> and <nav> filling in html order*/
 .layout { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 280px; gap: 24px; align-items: start; }
-.box, .tab { background: white; border: 1px solid #ecd9d6; border-radius: 10px; }
-.box { padding: 20px 28px; margin-bottom: 20px; }
+.box, .tab { background: white; border: 1px solid #ecd9d6; border-radius: 10px; } /* white box style  */
+.box { padding: 20px 28px; margin-bottom: 20px; } /* layout in box */
 
 /* tabs */
-.side { position: sticky; top: 20px; display: flex; flex-direction: column; gap: 12px; }
+.side { position: sticky; top: 20px; display: flex; flex-direction: column; gap: 12px; } /* tabs stuck and stacked */
 .tab { text-align: left; padding: 16px 18px; cursor: pointer; font-family: inherit; color: #3b2a20; }
-.tab-title { display: block; font-size: 21px; }
+.tab-title { display: block; font-size: 21px; } /* text in tabs */
 .tab-text { display: block; font-size: 14px; }
 .tab:hover { border-color: #c8693a; }
-.tab.active { background: #6b3f2a; }
+.tab.active { background: #6b3f2a; } /* change color when active */
 .tab.active .tab-title, .tab.active .tab-text { color: white; }
-.panel { display: none; }
-.panel.active { display: block; }
+.panel { display: none; } /* tabs java moves active based on what is clicked on */
+.panel.active { display: block; } /* together */
 
-/* picture, code, tables */
+/* code, tables */
+/* pre show sparql queries, overflow --> long lines sideways */
 pre { background: #fbe9ec; border-left: 3px solid #c8693a; padding: 14px; overflow-x: auto; font-size: 14px; }
-table { border-collapse: collapse; width: 100%; font-size: 15px; }
-th, td { text-align: left; padding: 8px 10px; border: 1px solid #dcc1bc; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; } /*  merge neigh cell borders into one thin line */
+th, td { text-align: left; padding: 8px 10px; border: 1px solid #dcc1bc; }  /* header and normal cell, border 4 sides */ 
 th { background: #fbe9ec; }
 summary { cursor: pointer; font-weight: 600; }
 
-/* D3 chart tooltip */
+/* D3 pointer tooltip going dark when above the specific bar */
 .tooltip { position: absolute; opacity: 0; pointer-events: none; background: #3b2a20; color: white;
            padding: 4px 10px; border-radius: 6px; font-size: 14px; }
 
-/* small screens: tabs above the text */
+/* small screens/phone. tabs above the text */
 @media (max-width: 800px) {
   .layout { grid-template-columns: 1fr; }
   .side { position: static; order: -1; }
