@@ -1,30 +1,30 @@
-
-<!doctype html>
-<html lang="en">
+<!doctype html> <!--  gives structure, links to css for layout -->
+<html lang="en"> <!--  confirms html in english -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Caffeine Medicine</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css"> <!-- links to style -->
 </head>
 
 <body>
-  <div class="layout">
+  <div class="layout"> <!-- split into 2 columns main (text) and nav (tabs) -->
 
     <main>
 
       <!-- HOME TAB -->
-      <section id="home" class="panel active">
+      <section id="home" class="panel active"> <!-- panel is specific tab section, active means opens here -->
 
-        <div class="box">
-          <h1>Caffeine as Medicine: can caffeine support or oppose the effects of medical treatments?</h1>
+        <div class="box"> <!-- type of class is box with white (linked in css) -->
+          <h1>Caffeine as Medicine: can caffeine support or oppose the effects of medical treatments?</h1> <!-- opening and closing headers -->
           <p>Which diseases are treated with medicines that act on the same receptors as caffeine, and do these medicines work in the same or the opposite way to caffeine?</p>        </div>
+              <!-- paragraphs have to be opened and closed -->
 
         <div class="box">
-          <h2>1. Introduction and Scientific Background</h2>
+          <h2>1. Introduction and Scientific Background</h2> <!-- application of diffrent header styles with css help -->
 
-          <b>Why does this matter?</b>
+          <b>Why does this matter?</b> <!-- in bold -->
           <p>Caffeine is the most widely consumed psychoactive substance, not only present in coffee but also in tea, energy drinks or even as a supplement in exercise.
             Consumed by 80-90% of the US population daily (Cornelis & El-Sohemy, 2007), caffeine becomes present in most peoples bodies every day.
             Therefore it is important to remember its activity as a drug, targeting specific receptors. These receptors might also be targetted by other drugs intended for medical use,
@@ -55,8 +55,8 @@
         <div class="box">
           <h2>Approach</h2>
         <p> This research project answers the research question by answering the three following questions. The data and conclusions can be visualized on the tabs on the right. </p>
-          <ol type="1">
-            <li>What receptors does caffeine target?</li>
+          <ol type="1"> <!-- ordered list means numerical values, type 1 numbers -->
+            <li>What receptors does caffeine target?</li> <!-- item in list -->
             <li>What other drugs act on those receptors and what diseases do they treat?</li>
           </ol>
         </div>
@@ -72,11 +72,11 @@
             <li>P2175: "medical condition treated"</li>
           </ol>
         </div>
-      </section>
+      </section> <!-- end of home section -->
 
 
-      <!-- SECTION 1 TAB -->
-      <section id="section1" class="panel">
+      <!-- SECTION 1 TAB --> <!-- filled with query1.js/rq -->
+      <section id="section1" class="panel"> <!-- not panel active, so not open on this tab -->
 
         <div class="box">
           <h2>Section 1: Which receptors does caffeine act on?</h2>
@@ -88,16 +88,18 @@
             at the bottom of the page.</p>
         </div>
 
+        <!-- results with all empty placeholders. query 1 fills each element it finds by its id -->
         <div class="box">
           <h3>Results</h3>
-          <div id="query1-chart"></div>
+          <div id="query1-chart"></div> <!-- d3 draws bar charts into query chart -->
+                    <!-- number of results replaced into number of results -->
                    <p>Wikidata currently lists <span id="query1-count">…</span> protein items that caffeine interacts with. This table loads live from Wikidata every time the page is opened.</p>
           <table>
-            <thead>
+            <thead> <!-- details on header row -->
               <tr><th>Protein</th><th>Wikidata ID</th></tr>
             </thead>
-            <tbody id="query1-results">
-              <tr><td colspan="2">Loading data from Wikidata…</td></tr>
+            <tbody id="query1-results"> <!-- details on rows filled by query1.js -->
+              <tr><td colspan="2">Loading data from Wikidata…</td></tr> <!-- <tr> = row, <th>/<td> = cell -->
             </tbody>
           </table>
 
@@ -116,7 +118,12 @@
         <div class="box">
           <h3>The SPARQL query</h3>
                   <pre><code id="query1-code">Loading query…</code></pre>
+                   <!-- <pre><code keeps line breaks and spaces, read exactly as is, html usually ignores-->
+                   <!-- "preformatted" = keep same, code confirms a code is being read -->
+                   <!-- java query 1 reads sparql 1, finds id="query1-code" and replaces loading query with text -->
+                   <!-- important!!! only have it in one place-->
           <p><a id="query1-link" target="_blank">Click here to run this query on Wikidata →</a></p>
+             <!--query1.js links to wikidata query service with same info (can comapre across)-->
 
         <h3>Understanding the SPARQL query</h3>
           <ul>
@@ -128,7 +135,7 @@
         </div>
       </section>
 
-      <!-- SECTIONS 2 TAB-->
+      <!-- SECTIONS 2 TAB--> <!--filled by query2.js/rq-->
       <section id="section2" class="panel">
 
         <div class="box">
@@ -143,11 +150,8 @@
 
         <div class="box">
           <h3>Results</h3>
-          <div id="query2-chart"></div>
+          <div id="query2-chart"></div> <!-- d3 draws section 2 bar chart into empty div-->
           <p>Wikidata currently lists <span id="query2-count">…</span> drug condition pairs. These load live from Wikidata every time the page is opened.</p>
-
-          <!-- Bar chart -->
-          <div id="query2-chart"></div>
 
 
           <!-- Full table, folded away -->
@@ -176,15 +180,13 @@
           <li><strong>Istradefylline</strong> selectively blocks the A2A receptor and is used in Parkinson's disease.</li>
           <li><strong>Nicardipine</strong> blocks the A3 receptor and treats high blood pressure and angina.</li>
       </ul>
-          </li>
 
           <h4>Drugs working the opposite way to caffeine</h4>
       <ul>
-          <li>>Adenosine is an agonist: it activates the adenosine receptors that caffeine blocks. It treats fast heart rhythms (Wolff–Parkinson–White syndrome, paroxysmal tachycardia).</li>
+      <li>Adenosine is an agonist: it activates the adenosine receptors that caffeine blocks. It treats fast heart rhythms (Wolff–Parkinson–White syndrome, paroxysmal tachycardia).</li>
       <li>Dantrolene is an antagonist of ryanodine receptors: it blocks the calcium release that caffeine activates. It treats malignant hyperthermia and muscle spasticity.</li>
       <li>Procaine also blocks ryanodine receptors, the opposite of caffeine. It is a local anaesthetic used against pain.</li>
       </ul>
-          </li>
 
   <p>In total, 4 drugs (17 conditions) work the same way as caffeine, and 3 drugs (10 conditions) work the opposite way. The agonist or antagonist behaviour of each drug
      was looked up in pharmacology databases (Guide to Pharmacology, DrugBank)</p>
@@ -213,9 +215,10 @@
 
     </main>
 
-    <!--TAB BOXES -->
+    <!--TAB BOXES --> <!--right side and actual buttons -->
+    <!-- connected to the id of section tabs in main and tabs.js -->
     <nav class="side">
-      <button class="tab active" data-tab="home">
+      <button class="tab active" data-tab="home"> <!--tab active, one that opens -->
         <span class="tab-title">Home</span>
         <span class="tab-text">Introduction and approach</span>
       </button>
@@ -233,7 +236,9 @@
   </div>
 
   <!-- SCRIPT CONNECTING -->
-  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+   <!--scripts loaded at end of body so elements exist and can then be connected. order matters!!!-->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script> <!--external d3 connection -->
+  <!--own scripts connected -->
   <script src="js/tabs.js"></script>
   <script src="js/wikidata.js"></script>
   <script src="js/query1.js"></script>
