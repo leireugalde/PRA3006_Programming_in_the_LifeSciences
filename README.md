@@ -29,5 +29,5 @@ Questions to answer
 2. What other drugs act on those proteins and what do they treat?
 
 # Access 
-Can access to the html file by clicking on the link of the "About" section of this repository. 
+Can access to the html file by clicking on the link of the "About" section of this repository, or by downloading the zip file and clicking on index.html in your downloads. 
 
